@@ -2,6 +2,52 @@
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
+## Installation & Setup
+
+### 1. Install Node.js
+
+Download and install the LTS version from https://nodejs.org, or install via winget on Windows:
+
+```bash
+winget install OpenJS.NodeJS.LTS
+```
+
+Verify the installation:
+
+```bash
+node -v
+npm -v
+```
+
+### 2. Clone and Open in VS Code
+
+```bash
+git clone https://github.com/vijaydobal23-bca/template.git
+cd template
+code .
+```
+
+*(If you already have the folder, open it in VS Code and launch the integrated terminal with `` Ctrl + ` ``.)*
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+### Available Scripts
+
+- `npm run dev` — Start the development server
+- `npm run build` — Build for production
+- `npm run preview` — Preview the production build locally
+- `npm run lint` — Run Oxlint
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
